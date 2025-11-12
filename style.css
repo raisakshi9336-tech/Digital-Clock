@@ -1,0 +1,53 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    background: url(https://images.unsplash.com/photo-1500964757637-c85e8a162699?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2103);
+    background-size: cover;
+}
+h2{
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+}
+.clock{
+    display: flex;
+}
+.clock.div{
+    margin: 5px;
+    position: relative;
+}
+.clock.span{
+    width: 600px;
+    height: 150px;
+    background: slateblue;
+    opacity: 8;
+    color: white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 120px;
+    text-shadow: 7px 7px 14px rgba(0,0,0,0.3);
+}
+.clock.text{
+    height: 60px;
+    font-size: 60px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    background: darkblue;
+    opacity: 0.8;
+}
+.clock #ampm{
+    bottom: 0;
+    position: absolute;
+    width: 60px;
+    height: 30px;
+    font-size: 30px;
+    background: green;
+}
